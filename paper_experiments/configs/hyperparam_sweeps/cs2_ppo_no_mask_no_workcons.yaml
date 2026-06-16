@@ -1,0 +1,6 @@
+# CS2 masking ablation.
+name: cs2_ppo_no_mask_no_workcons
+case_study: cs2
+sweep_axes:
+  lr_policy: [1.0e-4, 3.0e-4]
+common: { horizon: 1500, activation: relu }

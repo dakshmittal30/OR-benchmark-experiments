@@ -1,0 +1,14 @@
+# Minimal pinned dependency set. For exact reproducibility, this is the
+# baseline; major versions are upper-bounded in pyproject.toml. To regenerate
+# with hard pins, run: pip-compile --resolver=backtracking pyproject.toml
+
+torch>=2.0,<3
+numpy>=1.24,<3
+matplotlib>=3.7,<4
+pandas>=2.0,<3
+pyyaml>=6.0,<7
+tqdm>=4.60,<5
+
+# QueueTorch is a separate package vendored at external/QueueTorch/.
+# Conda users: environment.yml installs it automatically.
+# Pip-only users: `pip install -e external/QueueTorch` after `pip install -e .`.

@@ -1,0 +1,13 @@
+# Classical two-class single-server queue (no slowdown).
+# Maps to the paper's mu21_no_slow instance (mu2 = 2.1, no thresholds).
+#
+# Schema: matches the cfg dict passed to
+# or_benchmark.cs1.env.TwoClassAsymmetricSlowdownEnv.
+lambdas:        [0.75, 0.75]
+mu_normal:      [2.0, 2.1]
+holding_costs:  [1.0, 1.0]
+horizon_T:      600.0
+k1:             500        # set far above queue_capacity; slowdown is never active
+k2:             500
+beta:           [1.0, 1.0]
+queue_capacity: 600

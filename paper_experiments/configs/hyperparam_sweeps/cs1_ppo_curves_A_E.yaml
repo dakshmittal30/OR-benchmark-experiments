@@ -1,0 +1,12 @@
+# Five named configs — produces the eval-curves figure on the website (A-E).
+name: cs1_ppo_curves_A_E
+case_study: cs1
+configs:
+  - { id: A, label: relu_clip_decay,
+      lr_policy: 5.0e-4, activation: relu, obs_scale: 1.0,
+      clip_decay: true, lr_value_constant: true,
+      lr_decay_type: linear, lr_min_frac: 0.05 }
+  - { id: B, label: hidden_128, lr_policy: 1.0e-4, hidden_size: 128 }
+  - { id: C, label: baseline }
+  - { id: D, label: epochs_1, lr_policy: 1.0e-4, update_epochs: 1 }
+  - { id: E, label: small_batch, lr_policy: 1.0e-4, episodes_per_batch: 10 }

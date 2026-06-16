@@ -1,0 +1,16 @@
+# Stationary CS2 N-Model (Harrison 1998 topology, paper's setting2_normal).
+#
+# Schema matches the cfg dict passed to
+# or_benchmark.cs2.env.TwoQueueTwoServerNEnv.
+lambdas:           [0.9, 0.8]
+service_rates:     [1.0, 1.0, 1.0]      # (mu_11, mu_21, mu_22)
+holding_costs:     [10.0, 1.0]
+K1:                10000
+K2:                10000
+horizon_T:         5000.0
+preemptive:        true
+use_time_in_state: false
+arrival_profile:
+  - [0.00, 1.00, [1.0, 1.0]]
+service_profile:
+  - [0.00, 1.00, [1.0, 1.0, 1.0]]

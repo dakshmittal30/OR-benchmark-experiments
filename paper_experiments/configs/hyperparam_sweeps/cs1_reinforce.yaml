@@ -1,0 +1,8 @@
+# REINFORCE (with batch-mean baseline) sweep for CS1.
+name: cs1_reinforce
+case_study: cs1
+algorithm: reinforce
+sweep_axes:
+  lr_policy: [1.0e-5, 1.0e-4, 5.0e-4]
+  episodes_per_batch: [10, 50, 100]
+common: { hidden_size: 64 }

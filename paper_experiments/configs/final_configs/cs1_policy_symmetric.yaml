@@ -1,0 +1,17 @@
+# Single PPO config used for the symmetric tight slowdown policy heatmap.
+name: cs1_policy_symmetric
+case_study: cs1
+network_config: cs1_slowdown_symmetric
+ppo_config:
+  # the "relu_clip_decay" config (winning config on this instance)
+  lr_policy: 5.0e-4
+  activation: relu
+  lr_decay_type: linear
+  lr_min_frac: 0.05
+  clip_decay: true
+  obs_scale: 1.0
+  lr_value_constant: true
+  episodes_per_batch: 50
+  update_epochs: 3
+  hidden_size: 64
+  seed: 0

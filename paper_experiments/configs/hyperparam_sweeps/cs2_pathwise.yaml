@@ -1,0 +1,8 @@
+# Pathwise-DES sweep via QueueTorch (external/QueueTorch).
+name: cs2_pathwise
+case_study: cs2
+algorithm: pathwise
+backend: queuetorch
+sweep_axes:
+  lr_policy: [1.0e-4, 3.0e-4, 5.0e-4]
+common: { horizon: 5000 }

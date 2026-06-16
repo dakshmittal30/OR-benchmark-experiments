@@ -1,0 +1,21 @@
+name: or-benchmark
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch>=2.0,<3
+  - numpy>=1.24,<3
+  - matplotlib>=3.7,<4
+  - pandas>=2.0,<3
+  - pyyaml>=6.0,<7
+  - tqdm>=4.60,<5
+  - pip:
+      # The or_benchmark package itself (editable install of this repo).
+      - -e .
+      # Vendored QueueTorch — powers the pathwise pipeline. The local copy at
+      # external/QueueTorch/ carries modifications we rely on, so we install
+      # from the in-repo path rather than from PyPI. See external/README.md.
+      - -e ./external/QueueTorch

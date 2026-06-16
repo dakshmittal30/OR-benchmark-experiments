@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "or-benchmark"
+version = "0.1.0"
+description = "Companion code for 'Empirical Rigor Through Benchmarking in Operations Research'. Reusable library + paper-reproduction package."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10,<3.13"
+authors = [
+  { name = "Jing Dong" },
+  { name = "Daksh Mittal" },
+  { name = "Hongseok Namkoong" },
+]
+keywords = ["operations-research", "queueing", "reinforcement-learning", "benchmarking", "ppo"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "torch>=2.0,<3",
+  "numpy>=1.24,<3",
+  "matplotlib>=3.7,<4",
+  "pyyaml>=6.0,<7",
+  "pandas>=2.0,<3",
+  "tqdm>=4.60,<5",
+]
+
+# QueueTorch is a separate package with its own dependency stack; install it
+# from the vendored copy after this package:
+#     pip install -e external/QueueTorch
+# Conda users can skip that — environment.yml bundles the install.
+# See external/README.md for full details.
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7",
+  "ruff>=0.4",
+  "pip-tools",
+]
+
+[project.urls]
+Website = "https://dakshmittal30.github.io/OR-benchmark-website/"
+Repository = "https://github.com/dakshmittal30/OR-benchmark-experiments"
+Paper = "https://arxiv.org/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100

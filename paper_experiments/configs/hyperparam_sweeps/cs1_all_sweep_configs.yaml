@@ -1,0 +1,385 @@
+description: Full CS1 named PPO sweep configs from original run_respective_slow_sweep.py.
+  Each entry is a dict of PPOConfig field overrides; fields not listed take the PPOConfig
+  dataclass default (see or_benchmark.cs1.training_ppo.PPOConfig).
+configs:
+  baseline:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    ent_coef_final: 0.0
+  scale_10:
+    total_updates: 1000
+    ent_coef: 0.0
+    obs_scale: 10.0
+    eval_every: 20
+    ent_coef_final: 0.0
+  high_lr:
+    total_updates: 1000
+    lr_policy: 0.0003
+    lr_value: 0.001
+    ent_coef: 0.0
+    eval_every: 20
+    ent_coef_final: 0.0
+  small_batch:
+    total_updates: 1000
+    episodes_per_batch: 10
+    ent_coef: 0.0
+    ent_coef_final: 0.0
+  aggressive:
+    total_updates: 1000
+    episodes_per_batch: 10
+    lr_policy: 0.0003
+    lr_value: 0.001
+    ent_coef: 0.0
+    obs_scale: 10.0
+    ent_coef_final: 0.0
+  kitchen_sink:
+    total_updates: 1000
+    episodes_per_batch: 20
+    lr_policy: 0.0003
+    lr_value: 0.001
+    ent_coef: 0.0
+    obs_scale: 10.0
+    ent_coef_final: 0.0
+  hidden_128:
+    total_updates: 1000
+    ent_coef: 0.0
+    hidden: 128
+    eval_every: 20
+    ent_coef_final: 0.0
+  seed_1:
+    seed: 1
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    ent_coef_final: 0.0
+  seed_42:
+    seed: 42
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    ent_coef_final: 0.0
+  warmup_0:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_warmup_frac: 0.0
+    ent_coef_final: 0.0
+  warmup_10:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_warmup_frac: 0.1
+    ent_coef_final: 0.0
+  warmup_20:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_warmup_frac: 0.2
+    ent_coef_final: 0.0
+  lr_floor_5pct:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_min_frac: 0.05
+    ent_coef_final: 0.0
+  no_lr_decay:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_min_frac: 1.0
+    ent_coef_final: 0.0
+  no_ent_decay:
+    total_updates: 1000
+    eval_every: 20
+    ent_coef_final: 0.05
+  ent_decay_zero:
+    total_updates: 1000
+    eval_every: 20
+    ent_coef_final: 0.001
+  lr_linear_decay:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  lr_constant:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    lr_decay_type: constant
+    ent_coef_final: 0.0
+  ent_cosine_decay:
+    total_updates: 1000
+    eval_every: 20
+    ent_decay_type: cosine
+  ent_constant:
+    total_updates: 1000
+    eval_every: 20
+    ent_coef_final: 0.05
+    ent_decay_type: constant
+  both_linear:
+    total_updates: 1000
+    eval_every: 20
+    lr_decay_type: linear
+  both_cosine:
+    total_updates: 1000
+    eval_every: 20
+    ent_decay_type: cosine
+  hp_grid_01:
+    total_updates: 1000
+    clip_ratio: 0.1
+    lr_policy: 1.0e-05
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_02:
+    total_updates: 1000
+    episodes_per_batch: 200
+    clip_ratio: 0.1
+    lr_policy: 1.0e-05
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_03:
+    total_updates: 1000
+    lr_policy: 1.0e-05
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_04:
+    total_updates: 1000
+    episodes_per_batch: 200
+    lr_policy: 1.0e-05
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_05:
+    total_updates: 1000
+    clip_ratio: 0.1
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_06:
+    total_updates: 1000
+    episodes_per_batch: 200
+    clip_ratio: 0.1
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_07:
+    total_updates: 1000
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_08:
+    total_updates: 1000
+    episodes_per_batch: 200
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_09:
+    total_updates: 1000
+    clip_ratio: 0.1
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_10:
+    total_updates: 1000
+    episodes_per_batch: 200
+    clip_ratio: 0.1
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_11:
+    total_updates: 1000
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  hp_grid_12:
+    total_updates: 1000
+    episodes_per_batch: 200
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_01:
+    total_updates: 1000
+    episodes_per_batch: 10
+    clip_ratio: 0.1
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_02:
+    total_updates: 1000
+    clip_ratio: 0.1
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_03:
+    total_updates: 1000
+    episodes_per_batch: 100
+    clip_ratio: 0.1
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_04:
+    total_updates: 1000
+    episodes_per_batch: 10
+    clip_ratio: 0.1
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_05:
+    total_updates: 1000
+    clip_ratio: 0.1
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_06:
+    total_updates: 1000
+    episodes_per_batch: 100
+    clip_ratio: 0.1
+    lr_policy: 0.0005
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_07:
+    total_updates: 1000
+    episodes_per_batch: 10
+    clip_ratio: 0.1
+    lr_policy: 0.001
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_08:
+    total_updates: 1000
+    clip_ratio: 0.1
+    lr_policy: 0.001
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  unified_grid_09:
+    total_updates: 1000
+    episodes_per_batch: 100
+    clip_ratio: 0.1
+    lr_policy: 0.001
+    ent_coef: 0.0
+    activation: relu
+    lr_decay_type: linear
+    ent_coef_final: 0.0
+  large_batch:
+    episodes_per_batch: 200
+    ent_coef: 0.0
+    eval_every: 10
+  low_lr:
+    total_updates: 1500
+    lr_policy: 3.0e-05
+    lr_value: 0.0001
+    ent_coef: 0.0
+    eval_every: 30
+  low_lr_large_batch:
+    episodes_per_batch: 200
+    lr_policy: 3.0e-05
+    lr_value: 0.0001
+    ent_coef: 0.0
+    eval_every: 10
+  tight_clip:
+    total_updates: 1000
+    clip_ratio: 0.1
+    ent_coef: 0.0
+    eval_every: 20
+  epochs_1:
+    total_updates: 1000
+    update_epochs: 1
+    ent_coef: 0.0
+    eval_every: 20
+  fast_decay_500:
+    ent_coef: 0.0
+    eval_every: 10
+    lr_warmup_frac: 0.03
+  stable_combo:
+    total_updates: 1000
+    episodes_per_batch: 100
+    update_epochs: 2
+    clip_ratio: 0.15
+    lr_policy: 5.0e-05
+    lr_value: 0.00015
+    ent_coef: 0.0
+    eval_every: 20
+    ent_coef_final: 0.01
+  relu_raw:
+    total_updates: 1000
+    ent_coef: 0.0
+    obs_scale: 1.0
+    eval_every: 20
+    activation: relu
+    ent_coef_final: 0.0
+  relu_scaled:
+    total_updates: 1000
+    ent_coef: 0.0
+    eval_every: 20
+    activation: relu
+    ent_coef_final: 0.0
+  relu_no_kl:
+    total_updates: 1000
+    ent_coef: 0.0
+    obs_scale: 1.0
+    eval_every: 20
+    activation: relu
+    kl_target: 0.0
+    ent_coef_final: 0.0
+  relu_joint_value:
+    total_updates: 1000
+    ent_coef: 0.0
+    obs_scale: 1.0
+    eval_every: 20
+    activation: relu
+    separate_value_training: false
+    kl_target: 0.0
+    ent_coef_final: 0.0
+  relu_h64:
+    total_updates: 1000
+    ent_coef: 0.0
+    obs_scale: 1.0
+    eval_every: 20
+    activation: relu
+    ent_coef_final: 0.0
+  relu_clip_decay:
+    total_updates: 1000
+    clip_decay: true
+    lr_policy: 0.0005
+    lr_value: 0.00025
+    lr_value_constant: true
+    ent_coef: 0.0
+    obs_scale: 1.0
+    eval_every: 20
+    activation: relu
+    lr_min_frac: 0.05
+    lr_decay_type: linear
+    ent_coef_final: 0.0

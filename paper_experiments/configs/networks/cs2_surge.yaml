@@ -1,0 +1,19 @@
+# CS2 N-Model with service-rate surge (paper's setting2_slowdown):
+# mu_21 (server 2 -> class 1) drops to 40% during [0.35, 0.70] of T.
+#
+# Schema matches the cfg dict passed to
+# or_benchmark.cs2.env.TwoQueueTwoServerNEnv.
+lambdas:           [0.9, 0.8]
+service_rates:     [1.0, 1.0, 1.0]
+holding_costs:     [10.0, 1.0]
+K1:                10000
+K2:                10000
+horizon_T:         1500.0
+preemptive:        true
+use_time_in_state: true       # surge regime , time-augmented obs
+arrival_profile:
+  - [0.00, 1.00, [1.0, 1.0]]
+service_profile:
+  - [0.00, 0.35, [1.0, 1.0, 1.0]]
+  - [0.35, 0.70, [1.0, 0.4, 1.0]]   # mu_21 drops by factor 0.4
+  - [0.70, 1.00, [1.0, 1.0, 1.0]]

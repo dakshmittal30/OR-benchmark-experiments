@@ -1,0 +1,7 @@
+name: cs2_reinforce_T5000
+case_study: cs2
+algorithm: reinforce
+sweep_axes:
+  lr_policy: [1.0e-4, 3.0e-4]
+  baseline: [batch_mean, none]                # CS2 supports both via the --baseline flag
+common: { horizon: 5000 }

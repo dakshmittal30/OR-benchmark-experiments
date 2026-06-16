@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.python-version
+.envrc
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Claude Code
+.claude/
+
+# Experiment runtime outputs (regeneratable)
+runs/
+wandb/
+mlruns/
+*.pt
+*.ckpt
+*.pth
+
+# Generated figures — keep only the .gitkeep
+paper_experiments/figures/*
+!paper_experiments/figures/.gitkeep
+
+# Tier-2 artifacts — populated by paper_experiments/scripts/fetch_artifacts.sh
+# from the GitHub Release tarballs (cs1-results-v1.tar.gz, cs2-results-v1.tar.gz).
+# Tier-1 contents (cs1/summaries/, cs2/summaries/, cs2/dp_policies/) stay tracked.
+paper_experiments/artifacts/cs1/results/
+paper_experiments/artifacts/cs2/results/
+
+# Local notes
+NOTES.md
+TODO.md
+.tmp/
+release_artifacts/

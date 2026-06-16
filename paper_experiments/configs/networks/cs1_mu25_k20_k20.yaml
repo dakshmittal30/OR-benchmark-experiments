@@ -1,0 +1,11 @@
+# CS1 env instance "mu25_k20_k20" (port of ENV_CONFIGS["mu25_k20_k20"] from the original
+# run_respective_slow_sweep.py). Schema matches the cfg dict passed to
+# or_benchmark.cs1.env.TwoClassAsymmetricSlowdownEnv.
+lambdas:        [0.75, 0.75]
+mu_normal:      [2.0, 2.5]
+holding_costs:  [1.0, 1.0]
+horizon_T:      600.0
+k1:             20
+k2:             20
+beta:           [0.1, 0.1]
+queue_capacity: 150

@@ -1,0 +1,9 @@
+# Masking ablation sweep on CS1: no action mask, no work-conservation constraint.
+name: cs1_ppo_no_mask_no_workcons
+case_study: cs1
+sweep_axes:
+  lr_policy: [1.0e-4, 5.0e-4]
+  clip_ratio: [0.10, 0.20]
+common:
+  episodes_per_batch: 50
+  activation: relu

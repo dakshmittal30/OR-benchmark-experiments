@@ -1,0 +1,10 @@
+# Highly asymmetric slowdown: k1 = 8, k2 = 200 (queue-2 threshold effectively
+# never bites). Maps to the paper's mu21_k8_k200 instance.
+lambdas:        [0.75, 0.75]
+mu_normal:      [2.0, 2.1]
+holding_costs:  [1.0, 1.0]
+horizon_T:      600.0
+k1:             8
+k2:             200
+beta:           [0.1, 0.1]
+queue_capacity: 150

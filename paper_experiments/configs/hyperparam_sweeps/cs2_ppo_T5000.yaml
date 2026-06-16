@@ -1,0 +1,7 @@
+# CS2 PPO sweep at T=5000 — feeds the algorithm-families figure on the website.
+name: cs2_ppo_T5000
+case_study: cs2
+sweep_axes:
+  lr_policy: [1.0e-4, 3.0e-4, 5.0e-4]
+  episodes_per_batch: [50, 100, 200]
+common: { horizon: 5000, activation: relu, scenario: setting2_normal }

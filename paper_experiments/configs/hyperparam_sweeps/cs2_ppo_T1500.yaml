@@ -1,0 +1,7 @@
+# CS2 PPO sweep at T=1500 — used for surge + algorithm-compare experiments.
+name: cs2_ppo_T1500
+case_study: cs2
+sweep_axes:
+  lr_policy: [1.0e-4, 3.0e-4, 5.0e-4]
+  episodes_per_batch: [50, 100, 200]
+common: { horizon: 1500, activation: relu }

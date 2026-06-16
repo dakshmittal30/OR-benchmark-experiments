@@ -1,0 +1,15 @@
+# 3×2×2 factorial sweep — produces the 12-config × 5-instance heatmap on the website.
+# All configs share: activation=ReLU, LR schedule=linear, hidden_size=64,
+# update_epochs=3, max_grad_norm=1.0.
+name: cs1_ppo_grid_12
+case_study: cs1
+sweep_axes:
+  lr_policy:         [1.0e-5, 1.0e-4, 5.0e-4]
+  clip_ratio:        [0.10, 0.20]
+  episodes_per_batch:[50, 200]
+common:
+  activation: relu
+  lr_decay_type: linear
+  hidden_size: 64
+  update_epochs: 3
+  max_grad_norm: 1.0

@@ -1,0 +1,5 @@
+algo,run,hp,latest_eval,min_eval,last_train_step,last_eval_step,dp_optimal
+PPO,setA_conservative,"lr=3e-05, clip=0.10, ep/b=175",31.83413588059808,30.727702830906157,350.0,350.0,30.784522562811617
+"Pathwise (qtorch, PPO-matched net)",ppg_softmax_matched_lr1e3_t010_b1,"lr=1e-3, env_temp=0.10, batch=1",31.16934585571289,30.506935119628906,99.0,99.0,30.784522562811617
+REINFORCE (batch baseline),rb_grid_07,"lr=1e-03, b=10",43.70730292056952,40.248037711595146,300.0,300.0,30.784522562811617
+REINFORCE (no baseline),rnb_grid_04,"lr=5e-04, b=10",43.70730292056952,38.521073997570866,300.0,300.0,30.784522562811617

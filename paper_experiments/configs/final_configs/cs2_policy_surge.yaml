@@ -1,0 +1,13 @@
+# Single PPO config used for the N-model surge policy panel.
+name: cs2_policy_surge
+case_study: cs2
+network_config: cs2_surge
+ppo_config:
+  lr_policy: 3.0e-4
+  episodes_per_batch: 100
+  update_epochs: 3
+  clip_ratio: 0.20
+  activation: relu
+  hidden_size: 64
+  horizon: 1500
+  seed: 0

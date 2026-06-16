@@ -1,0 +1,29 @@
+# Example PPO config for the cs2 quickstart.
+# Any subset of PPOConfig fields can be set here; unset fields use the
+# dataclass defaults from or_benchmark.cs2.training_ppo.PPOConfig.
+#
+# Values below are tuned for a fast demo (~minutes on a laptop). For paper
+# settings, see paper_experiments/configs/hyperparam_sweeps/cs2_*.yaml.
+
+# Core PPO knobs
+lr_policy:          5.0e-4
+lr_value:           2.5e-4
+clip_ratio:         0.2
+clip_decay:         true
+ent_coef:           0.05
+ent_coef_final:     0.005
+
+# Network
+hidden:             20
+activation:         tanh
+
+# Batch / schedule (demo-sized)
+total_updates:      50
+episodes_per_batch: 20
+update_epochs:      3
+eval_every:         10
+eval_episodes:      100
+
+# Misc
+seed:               0
+obs_scale:          20.0

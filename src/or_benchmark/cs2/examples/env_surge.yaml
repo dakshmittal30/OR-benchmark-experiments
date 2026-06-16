@@ -1,0 +1,16 @@
+# Surge-regime CS2 N-Model example for the quickstart.
+# mu_21 drops to 40% during [0.35, 0.70] of the horizon.
+lambdas:           [0.9, 0.8]
+service_rates:     [1.0, 1.0, 1.0]
+holding_costs:     [10.0, 1.0]
+K1:                100
+K2:                100
+horizon_T:         1500.0
+preemptive:        true
+use_time_in_state: true        # time-augmented obs for the surge regime
+arrival_profile:
+  - [0.00, 1.00, [1.0, 1.0]]
+service_profile:
+  - [0.00, 0.35, [1.0, 1.0, 1.0]]
+  - [0.35, 0.70, [1.0, 0.4, 1.0]]
+  - [0.70, 1.00, [1.0, 1.0, 1.0]]

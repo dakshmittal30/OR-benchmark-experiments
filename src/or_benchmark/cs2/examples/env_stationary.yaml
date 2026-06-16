@@ -1,0 +1,16 @@
+# Stationary CS2 N-Model example for the quickstart.
+# NOT the paper's setting2_normal , a slightly trimmed K1/K2 so the
+# demo finishes faster. For paper instances see
+# paper_experiments/configs/networks/cs2_*.yaml.
+lambdas:           [0.9, 0.8]
+service_rates:     [1.0, 1.0, 1.0]
+holding_costs:     [10.0, 1.0]
+K1:                100
+K2:                100
+horizon_T:         1500.0
+preemptive:        true
+use_time_in_state: false
+arrival_profile:
+  - [0.00, 1.00, [1.0, 1.0]]
+service_profile:
+  - [0.00, 1.00, [1.0, 1.0, 1.0]]

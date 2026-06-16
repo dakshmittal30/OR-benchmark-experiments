@@ -1,0 +1,15 @@
+# Single PPO config used for the asymmetric slowdown policy heatmap.
+name: cs1_policy_asymmetric
+case_study: cs1
+network_config: cs1_slowdown_asymmetric
+ppo_config:
+  lr_policy: 5.0e-4
+  activation: relu
+  lr_decay_type: linear
+  lr_min_frac: 0.05
+  clip_decay: true
+  obs_scale: 1.0
+  episodes_per_batch: 50
+  update_epochs: 3
+  hidden_size: 64
+  seed: 0

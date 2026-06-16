@@ -1,0 +1,13 @@
+# Single PPO config used for the N-model stationary policy panel.
+name: cs2_policy_stationary
+case_study: cs2
+network_config: cs2_stationary
+ppo_config:
+  lr_policy: 3.0e-4
+  episodes_per_batch: 100
+  update_epochs: 3
+  clip_ratio: 0.20
+  activation: relu
+  hidden_size: 64
+  horizon: 5000
+  seed: 0

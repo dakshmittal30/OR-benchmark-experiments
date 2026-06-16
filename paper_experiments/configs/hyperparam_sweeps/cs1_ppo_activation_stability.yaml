@@ -1,0 +1,10 @@
+# ReLU vs Tanh comparison — produces the AC_top3_curves_200 figure on the website.
+# Holds everything else fixed and varies only the activation function.
+name: cs1_ppo_activation_stability
+case_study: cs1
+sweep_axes:
+  activation: [relu, tanh]
+common:
+  lr_policy: 1.0e-4
+  hidden_size: 64
+  update_epochs: 3

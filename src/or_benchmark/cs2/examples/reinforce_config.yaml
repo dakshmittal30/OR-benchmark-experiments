@@ -1,0 +1,23 @@
+# Example REINFORCE config for the cs2 quickstart.
+# Any subset of ReinforceConfig fields can be set here; unset fields use
+# the dataclass defaults from
+# or_benchmark.cs2.training_reinforce.ReinforceConfig.
+
+# Optimisation
+lr:              5.0e-4
+max_grad_norm:   1.0
+
+# Network
+hidden:          64
+activation:      relu
+
+# Batch / schedule (demo-sized)
+total_updates:   50
+batch_episodes:  20
+gamma:           1.0
+eval_every:      10
+eval_episodes:   100
+
+# Misc
+seed:            0
+obs_scale:       20.0

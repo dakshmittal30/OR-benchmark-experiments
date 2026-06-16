@@ -1,0 +1,37 @@
+# CS2 env scenario "setting1_slowdown" (port of SCENARIOS["setting1_slowdown"] from the original
+# n_network_ppo_timevarying.py). Schema matches the cfg dict passed to
+# or_benchmark.cs2.env.TwoQueueTwoServerNEnv.
+lambdas:
+- 0.95
+- 0.8
+service_rates:
+- 1.0
+- 1.0
+- 1.0
+holding_costs:
+- 10.0
+- 1.0
+K1: 10000
+K2: 10000
+horizon_T: 1500.0
+preemptive: true
+use_time_in_state: true
+arrival_profile:
+- - 0.0
+  - 0.35
+  - - 1.0
+    - 1.0
+- - 0.35
+  - 0.7
+  - - 0.8947368421052632
+    - 1.1874999999999998
+- - 0.7
+  - 1.0
+  - - 1.0
+    - 1.0
+service_profile:
+- - 0.0
+  - 1.0
+  - - 1.0
+    - 1.0
+    - 1.0

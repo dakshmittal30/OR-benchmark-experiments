@@ -1,0 +1,7 @@
+name: cs2_reinforce_T1500
+case_study: cs2
+algorithm: reinforce
+sweep_axes:
+  lr_policy: [1.0e-4, 3.0e-4]
+  baseline: [batch_mean, none]
+common: { horizon: 1500 }

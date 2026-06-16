@@ -1,0 +1,5 @@
+case,variant,shown_config,is_forced,sweep_best_config,n_configs,shown_min_eval,shown_latest_eval,shown_last_update,sweep_best_min_eval,dp_optimal
+cs1,masked+workcons,baseline,1,relu_clip_decay,35,30.7093,30.9826,1000,29.6667,
+cs1,no_mask_no_workcons,hp_grid_07,1,hp_grid_11,6,31.0900,31.0900,1000,25.6389,
+cs2,masked+workcons,setA_clip_010,0,setA_clip_010,16,30.7476,31.1833,300,30.7476,30.784522562811617
+cs2,no_mask_no_workcons,cs2_unified_grid_05,0,cs2_unified_grid_05,9,30.1865,30.3965,500,30.1865,30.784522562811617
