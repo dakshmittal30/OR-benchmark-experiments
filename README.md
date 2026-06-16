@@ -68,7 +68,7 @@ Other entry points (REINFORCE, DP, pathwise) live alongside under
 For retraining individual experiments in the paper or the full reproduction sweep, see
 [`paper_experiments/README.md`](paper_experiments/README.md).
 
-## Citing
+## Citation
 
 ```bibtex
 @article{dong2026empirical,
