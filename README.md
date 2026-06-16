@@ -1,11 +1,11 @@
-# OR-Benchmark Experiments
+# Empirical Rigor Through Benchmarking in Operations Research
 
-> Companion code for **Empirical Rigor Through Benchmarking in Operations Research**.
-
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
-[![Website](https://img.shields.io/badge/website-companion-blue)](https://dakshmittal30.github.io/OR-benchmark-website/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/python-3.10%E2%80%933.12-blue.svg)](pyproject.toml)
+<p align="center">
+  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://dakshmittal30.github.io/OR-benchmark-website/"><img src="https://img.shields.io/badge/website-companion-blue" alt="Website"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%E2%80%933.12-blue.svg" alt="Python"></a>
+</p>
 
 ## About
 
@@ -27,8 +27,6 @@ and the unexpected effects of imposing structural restrictions on the
 policy class. The
 [companion website](https://dakshmittal30.github.io/OR-benchmark-website/)
 walks through the findings.
-
-## Two blocks
 
 - **[`src/or_benchmark/`](src/or_benchmark/)**: installable Python package
   exposing PPO, REINFORCE, DP, and pathwise (QueueTorch) trainers, plus the
@@ -70,16 +68,6 @@ Other entry points (REINFORCE, DP, pathwise) live alongside under
 For retraining individual experiments in the paper or the full reproduction sweep, see
 [`paper_experiments/README.md`](paper_experiments/README.md).
 
-## Documentation structure
-
-- **Case studies (CS1, CS2)**
-  → [`src/or_benchmark/cs1/README.md`](src/or_benchmark/cs1/README.md) (two-class single-server queue),
-    [`src/or_benchmark/cs2/README.md`](src/or_benchmark/cs2/README.md) (N-Model)
-- **Paper experiments and reproduction**
-  → [`paper_experiments/README.md`](paper_experiments/README.md)
-- **Vendored QueueTorch dependency**
-  → [`external/README.md`](external/README.md)
-
 ## Citing
 
 ```bibtex
@@ -92,15 +80,11 @@ For retraining individual experiments in the paper or the full reproduction swee
 }
 ```
 
-## License
-
-MIT. See [LICENSE](LICENSE).
-
 ## Acknowledgements
 
 The pathwise-gradient pipeline in this codebase builds on
 [QueueTorch](https://github.com/DifferentiableQueue/QueueTorch), a PyTorch-based differentiable discrete-event
 simulator for queueing networks. A modified copy is vendored at
-[`external/QueueTorch/`](external/QueueTorch/) with the
+[`external/QueueTorch/`](external/QueueTorch/) and the 
 modifications we made are documented in
 [`external/README.md`](external/README.md).
