@@ -8,7 +8,8 @@ set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/_lib.sh"
 
 RELEASE_TAG="${OR_BENCH_RELEASE_TAG:-v0.1.0}"
-BASE_URL="https://github.com/dakshmittal30/OR-benchmark-experiments/releases/download/${RELEASE_TAG}"
+RELEASE_REPO="${OR_BENCH_RELEASE_REPO:-namkoong-lab/OR-benchmark-experiments}"
+BASE_URL="https://github.com/${RELEASE_REPO}/releases/download/${RELEASE_TAG}"
 
 cd "$REPO_ROOT/artifacts"
 

@@ -49,8 +49,8 @@ dev = [
 
 [project.urls]
 Website = "https://dakshmittal30.github.io/OR-benchmark-website/"
-Repository = "https://github.com/dakshmittal30/OR-benchmark-experiments"
-Paper = "https://arxiv.org/"
+Repository = "https://github.com/namkoong-lab/OR-benchmark-experiments"
+Paper = "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6974119"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,7 +1,7 @@
 # Empirical Rigor Through Benchmarking in Operations Research
 
 <p align="center">
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6974119"><img src="https://img.shields.io/badge/SSRN-6974119-b31b1b.svg" alt="SSRN"></a>
   <a href="https://dakshmittal30.github.io/OR-benchmark-website/"><img src="https://img.shields.io/badge/website-companion-blue" alt="Website"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%E2%80%933.12-blue.svg" alt="Python"></a>
@@ -9,8 +9,9 @@
 
 ## About
 
-This repo accompanies the paper **Empirical Rigor Through Benchmarking in
-Operations Research** (Dong, Mittal, Namkoong, 2026). The paper makes the
+This repo accompanies the paper
+**[Empirical Rigor Through Benchmarking in Operations Research](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6974119)**
+(Dong, Mittal, Namkoong, 2026). The paper makes the
 case for a rigorous benchmarking ecosystem in stochastic operations
 research, with reusable simulation environments, structured instance
 families, theory-grounded baselines, and standardized evaluation protocols.
@@ -44,7 +45,7 @@ walks through the findings.
 ### 1. Set up the environment
 
 ```bash
-git clone https://github.com/dakshmittal30/OR-benchmark-experiments
+git clone https://github.com/namkoong-lab/OR-benchmark-experiments
 cd OR-benchmark-experiments
 conda env create -f environment.yml   # installs or_benchmark + QueueTorch
 conda activate or-benchmark
@@ -76,7 +77,8 @@ For retraining individual experiments in the paper or the full reproduction swee
   author  = {Dong, Jing and Mittal, Daksh and Namkoong, Hongseok},
   journal = {Operations Research (under review)},
   year    = {2026},
-  url     = {https://arxiv.org/abs/XXXX.XXXXX},
+  note    = {Available at SSRN: \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6974119}},
+  url     = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6974119},
 }
 ```
 
